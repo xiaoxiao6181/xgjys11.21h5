@@ -5,7 +5,7 @@
     apiBaseUrl: local ? '/api/v1' : 'https://api.xj673.work/api/v1',
     assetOrigin: local ? '' : 'https://api.xj673.work',
     siteKind: 'mobile',
-    pcSiteUrl: 'https://hkexp.z11.web.core.windows.net',
-    mobileSiteUrl: 'https://hkexh.z11.web.core.windows.net',
+    pcSiteUrl: 'https://hkexp-ctkpu.ondigitalocean.app',
+    mobileSiteUrl: 'https://hkexh-emnv-6zprj.ondigitalocean.app',
   }
 })()
